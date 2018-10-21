@@ -17,7 +17,7 @@ This has the huge advantage, that you only have to write the logic for your bot 
 Further, the framework is built upon the .net core framework, allowing you to run your bot on your favorite OS.
 And since the framework is full **open source**, it's completly **free!**
 
-## What can the AweseomChatBot do?
+## What can AweseomChatBot do?
 The framework is basically an abstraction, abstracting general chat bot features, like commands, configuration, command handlers, ...
 
 It provides to you an easy to use framework, where you can add your own command with very little code, and still have full control on every part of the framework. Every part of the framework is interchangable and decoupled, meaning you can inject your own code / override functions whenever needed.
