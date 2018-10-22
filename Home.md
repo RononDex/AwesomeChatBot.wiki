@@ -23,9 +23,9 @@ The framework is basically an abstraction, abstracting general chat bot features
 It provides to you an easy to use framework, where you can add your own command with very little code, and still have full control on every part of the framework. Every part of the framework is interchangable and decoupled, meaning you can inject your own code / override functions whenever needed.
 
 ## How can I use it?
-First, since this framework is an abstract chat bot framework, it doesn't work on its own! 
+Since this framework is an abstract chat bot framework, it doesn't work on its own! 
 
-It will need an Api wrapper to work. For example for the discord API there is the wrapper [AwesomeChatBot.Discord](https://www.nuget.org/packages/AwesomeChatBot.Discord/) that will allow your bot to work with discord. Since this framework is open source, it's very easy to create your own api wrapper if a wrapper for your favorite chat app does not exist yet. Check github repository from the discord wrapper for more information: https://github.com/RononDex/AwesomeChatBot.Discord
+It will need an API wrapper to work. For example, for the discord API, there is the wrapper [AwesomeChatBot.Discord](https://www.nuget.org/packages/AwesomeChatBot.Discord/) that will allow your bot to work with discord. Since this framework is open source, it's very easy to create your own API wrapper if a wrapper for your favorite chat app does not exist yet. Check GitHub repository from the discord wrapper for more information: https://github.com/RononDex/AwesomeChatBot.Discord
 
 The framework can then be initialized using 
 ```csharp
