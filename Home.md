@@ -33,4 +33,15 @@ var discordWrapper = new AwesomeChatBot.Discord.DiscordWrapper(discordToken, log
 var chatbotFramework = new AwesomeChatBot.AwesomeChatBot(discordWrapper, loggerFactory, chatbotSettings);
 ```
 
+## Commands?
+Your commands have to implement the abstract class `AwesomeChatBot.Commands.Command` and further have to implement at least one command type interface (for example `AwesomeChatBot.Commands.Handlers.IRegexCommand`)
 
+For more information see the wiki-page Commands
+
+## Handlers? What are those?
+CommandHandlers are an important part of the framework, they determine how your commands can be called.
+Whenever a new message is received by the bot, it will get passed along to all registered command handlers. The command handler is tasked to determine whether, for the given message, a certain command should be executed.
+
+For example, the `RegexCommandHandler` will use regex to determine if a given command should be executed or not. Every command implementing the `IRegexCommand` interface will be checked with this handler.
+
+For more information see the wiki-page Handlers
